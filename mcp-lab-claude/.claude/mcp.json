@@ -1,0 +1,13 @@
+{
+    "mcpServers": {
+      "claude-code-tools": {
+        "type": "stdio",
+        "command": "/Users/jonathannolasco/Documents/workspace/pragmma/ai/sesion-03/mcp-lab-claude/.venv/bin/python",
+        "args": ["/Users/jonathannolasco/Documents/workspace/pragmma/ai/sesion-03/mcp-lab-claude/server.py"],
+        "env": {
+          "PYTHONUNBUFFERED": "1"
+        }
+      }
+    }
+  }
+  
